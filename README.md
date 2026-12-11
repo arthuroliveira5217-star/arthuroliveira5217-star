@@ -99,20 +99,6 @@ Estou em fase de aprendizado e evoluindo por meio de **cursos e cronogramas de e
 
 ---
 
-## 🐍 Minha atividade
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/output/github-snake.svg">
-  <img alt="Cobrinha comendo meus commits" src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPO/output/github-snake.svg">
-</picture>
-
-</div>
-
----
-
 ## 🎓 Formação
 
 **Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio**
